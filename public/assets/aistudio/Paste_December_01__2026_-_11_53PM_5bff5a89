@@ -1,0 +1,896 @@
+# BUILD A FULLY FUNCTIONAL WEB APPLICATION: SCHOLARSHIP & GOVERNMENT SCHEME ELIGIBILITY CHECKER
+
+Build a fully functional, modern, responsive web application titled **"Scholarship & Government Scheme Eligibility Checker"**.
+
+The primary purpose of this application is to help students and eligible citizens discover government scholarships and welfare schemes for which they may potentially qualify, based on their educational background, location, income range, academic performance and other relevant eligibility criteria.
+
+The platform must simplify scholarship discovery, provide accurate and structured scheme information, explain eligibility conditions in understandable language, redirect users to official application portals and maintain secure user accounts without collecting unnecessary sensitive personal information.
+
+The application must be implemented as a working web application with frontend, backend/database integration, authentication, eligibility logic, functional navigation and realistic scheme data. Do not create a static UI-only prototype.
+
+---
+
+## 1. DESIGN AND USER INTERFACE
+
+Create a modern, professional, student-friendly government-benefit discovery platform.
+
+### Design requirements:
+- Use a professional design with dark navy blue, white, light blue, teal and subtle green accents.
+- Use a clean, accessible and modern interface.
+- Include a logo featuring a graduation cap, document, search symbol or government-benefit discovery concept.
+- Create a responsive layout for desktops, tablets and mobile devices.
+- Use modern typography, subtle animations, hover effects and smooth transitions.
+- Use cards, icons, badges, progress indicators and visual indicators where appropriate.
+- Make the interface easy to use for students unfamiliar with government portals.
+- Avoid excessive clutter, overly decorative elements and unnecessary animation.
+- Use a consistent design system throughout the application.
+- Ensure accessible labels, readable contrast, keyboard navigation and responsive form layouts.
+
+The platform should feel like a genuine educational and government-benefit discovery platform.
+
+---
+
+## 2. HOME PAGE / DASHBOARD
+
+Create an attractive homepage with the following:
+
+### Hero section:
+Heading:
+"Find Government Scholarships & Schemes You May Be Eligible For."
+
+Subheading:
+"Discover financial assistance, scholarships and government benefits based on your eligibility — all in one place."
+
+Primary CTA:
+"Check My Eligibility"
+
+Secondary CTA:
+"Explore Scholarships"
+
+### Dashboard statistics:
+Display meaningful statistics based only on actual database data, such as:
+- Total schemes available in the platform.
+- Central government schemes.
+- State government schemes.
+- Scholarship schemes.
+- Schemes saved by the logged-in user.
+
+Do not invent real-time statistics. If the platform contains seeded demonstration data, clearly identify the statistics as platform dataset statistics.
+
+### Dashboard sections:
+- Recommended schemes.
+- Recently added schemes.
+- Application deadlines approaching.
+- Popular scholarships.
+- Saved schemes.
+- Quick eligibility checker.
+- Government portal directory.
+- Recent user activity, where available.
+
+### Quick access cards:
+- Find Scholarships.
+- Find Government Schemes.
+- Check Eligibility.
+- Saved Schemes.
+- Application Links.
+- Scholarship Portal Directory.
+
+---
+
+## 3. OBJECTIVE 1: SCHOLARSHIP ELIGIBILITY CHECKER
+
+Develop the core feature of the platform: a rule-based scholarship eligibility checker.
+
+Users should be able to enter a minimum set of information and receive a list of potentially matching scholarships.
+
+### Eligibility form fields:
+
+Use only the information necessary for matching.
+
+- State of residence.
+- Education level.
+- Course or degree.
+- Academic year or year of study.
+- Annual family income range.
+- Academic performance range, percentage or CGPA.
+- Gender, only where explicitly relevant to a scheme.
+- Social category, optional and only when relevant to scheme eligibility.
+- Disability status, optional and only where relevant.
+- Other eligibility conditions only if required by specific scheme rules.
+
+### Privacy requirements:
+- Do not request Aadhaar numbers.
+- Do not request bank account numbers.
+- Do not request OTPs.
+- Do not request government portal passwords.
+- Do not request caste certificates, income certificates or other documents.
+- Do not require users to upload documents.
+- Do not ask users for exact sensitive information when a range or category is sufficient.
+- Allow eligibility checking without registration.
+- Do not permanently save eligibility form responses by default.
+- Only save a user's profile preferences when they explicitly opt in.
+- Provide a clear privacy explanation before submitting eligibility information.
+
+### Eligibility matching logic:
+
+Implement a genuine rule-based matching engine using the stored scheme criteria.
+
+The eligibility engine should compare the user's inputs against scheme criteria including:
+- Income requirements.
+- Education level.
+- Course eligibility.
+- Academic year.
+- State or domicile restrictions.
+- Minimum academic score.
+- Gender-specific eligibility where applicable.
+- Category-specific eligibility where applicable.
+- Disability-related criteria where applicable.
+- Other documented scheme conditions.
+
+### Results page:
+
+Display:
+- Scheme name.
+- Eligibility match status.
+- Why the scheme matched.
+- Which criteria matched.
+- Which criteria remain unverified.
+- Which conditions appear unmet, if applicable.
+- Benefit or assistance amount, if verified.
+- Application deadline, if verified.
+- Scheme provider or department.
+- Official application link.
+- Required documents as listed by the official source, without collecting them.
+- Last verified date.
+- Save scheme button.
+
+### Eligibility classification:
+
+Use the following classifications:
+
+1. **Potentially Eligible**
+   - The entered details match all known required criteria in the dataset.
+
+2. **Possible Match – Verification Required**
+   - Some criteria match but additional information or official verification is required.
+
+3. **Not Matched**
+   - One or more known mandatory eligibility conditions do not match.
+
+Never claim guaranteed eligibility, scholarship approval or guaranteed funding.
+
+Clearly state that eligibility results are preliminary and final eligibility is determined by the respective government department or scholarship authority.
+
+---
+
+## 4. OBJECTIVE 2: GOVERNMENT SCHEME DISCOVERY
+
+Develop a separate government scheme discovery module.
+
+The application must not be restricted to scholarships. Users should also be able to discover relevant government schemes based on their profile and interests.
+
+### Scheme categories:
+
+Include categories such as:
+- Education and Scholarships.
+- Women and Child Welfare.
+- Employment and Skill Development.
+- Social Welfare.
+- Agriculture.
+- Health and Wellness.
+- Financial Assistance.
+- Housing.
+- Disability Welfare.
+- Entrepreneurship.
+- Other government welfare schemes.
+
+### Features:
+- Browse schemes by category.
+- Filter schemes by state.
+- Filter schemes by central or state government.
+- Search by scheme name.
+- Search by keyword.
+- Filter by eligibility.
+- Filter by benefit type.
+- Filter by application status.
+- Display schemes with verified official information.
+- Display scheme descriptions.
+- Display eligibility conditions.
+- Display application process.
+- Display required documents according to official sources.
+- Display benefits and assistance details.
+- Display official website.
+- Display last verified date.
+- Allow saving schemes.
+
+### Scheme type labels:
+
+Clearly classify schemes as:
+- Central Government.
+- State Government.
+- Karnataka Government, where applicable.
+- Other State Government.
+
+Do not mix central and state scheme classifications.
+
+---
+
+## 5. OBJECTIVE 3: OFFICIAL SCHOLARSHIP AND GOVERNMENT PORTAL DIRECTORY
+
+Create a dedicated portal directory containing genuine official websites.
+
+Organize portals into separate sections.
+
+### A. CENTRAL GOVERNMENT SCHOLARSHIP PORTALS
+
+Include:
+
+National Scholarship Portal (NSP):
+https://scholarships.gov.in/
+
+Portal description:
+Official portal for scholarship schemes offered through participating central government ministries, departments and other scheme providers.
+
+Include the following example schemes where their official listing and details can be verified:
+- AICTE Pragati Scholarship Scheme for Girl Students.
+- AICTE Saksham Scholarship Scheme for Specially Abled Students.
+- AICTE Swanath Scholarship Scheme.
+- PM-USP Central Sector Scheme of Scholarship for College and University Students.
+- Ishan Uday Special Scholarship Scheme.
+- National Scholarship for Post Graduate Studies.
+- Top Class Education schemes.
+- Other schemes listed on NSP.
+
+These are examples and must not be presented as permanently available or universally applicable. Their current application status must be verified from the official portal.
+
+### B. KARNATAKA STATE GOVERNMENT SCHOLARSHIP PORTALS
+
+Include:
+
+Karnataka State Scholarship Portal:
+https://ssp.karnataka.gov.in/
+
+Where a scheme's official application portal is specifically verified, include the appropriate official link, including:
+
+SSP Post-Matric Portal:
+https://ssp.postmatric.karnataka.gov.in/homepage.aspx
+
+Include Karnataka scheme categories administered by departments such as:
+- Social Welfare Department.
+- Tribal Welfare Department.
+- Backward Classes Welfare Department.
+- Minority Welfare Department.
+- Disability Welfare Department.
+- Labour Welfare Department.
+- Collegiate Education.
+- Karnataka State Brahmin Development Board.
+- Other departments when verified.
+
+Include relevant schemes such as:
+- Post-Matric scholarships.
+- Pre-Matric scholarships.
+- Vidyasiri where verified.
+- Department-specific educational assistance.
+- Other eligible Karnataka state schemes.
+
+Do not assume every scheme is open to every student.
+
+### C. GOVERNMENT SCHEME DISCOVERY PORTAL
+
+Include:
+
+myScheme:
+https://www.myscheme.gov.in/
+
+Portal description:
+A Government of India scheme discovery platform that helps citizens discover government schemes from central and state governments based on eligibility.
+
+Allow users to open the official myScheme website directly.
+
+### Portal directory requirements:
+
+Each portal card must contain:
+- Portal name.
+- Government or department classification.
+- Description.
+- Official URL.
+- Visit Official Website button.
+- Last verified date where available.
+
+Do not create fake official links.
+
+Do not use unofficial websites as official application links.
+
+---
+
+## 6. OBJECTIVE 4: PRIVACY-FIRST ELIGIBILITY AND DATA PROTECTION
+
+Privacy must be a central design principle of this application.
+
+The platform must help users identify schemes without collecting highly sensitive personal data.
+
+### Privacy architecture:
+
+- Anonymous eligibility checking must be supported.
+- Registration must not be required to browse or check eligibility.
+- Eligibility form data must not automatically be stored permanently.
+- Only store profile information if the user explicitly opts in.
+- Store only the minimum necessary account information.
+- Do not collect Aadhaar numbers, OTPs, bank account details, government portal login credentials or uploaded personal documents.
+- Do not store users' credentials for government scholarship websites.
+- Do not provide a feature for logging into government portals on behalf of users.
+- Never request or store government portal passwords.
+- Do not impersonate government portals.
+- Do not collect information that the project cannot securely protect.
+
+### User privacy controls:
+
+Provide:
+- Privacy policy page.
+- Data collection explanation.
+- Account deletion option.
+- Saved profile deletion option.
+- Saved schemes deletion option.
+- Logout functionality.
+- Clear explanation of what information is stored.
+
+If the user does not opt in to saving profile data, process eligibility information temporarily and do not persist it.
+
+---
+
+## 7. OBJECTIVE 5: USER AUTHENTICATION AND ACCOUNT MANAGEMENT
+
+Implement a complete secure registration and login system using Supabase Authentication.
+
+### Required features:
+- User registration.
+- Login.
+- Logout.
+- Forgot password.
+- Password reset.
+- Email verification where configured.
+- Secure session management.
+- Authentication error handling.
+- Protected user dashboard.
+- Account deletion.
+
+### Database security:
+
+- Use Supabase Auth for account authentication.
+- Never store passwords in plain text.
+- Never create a custom password table.
+- Never manually store password hashes in the application's public database.
+- Let Supabase Auth manage authentication credentials.
+- Use Row Level Security (RLS).
+- Ensure a user can only access their own saved schemes, preferences and personal records.
+- Prevent unauthorized access to private data.
+- Do not expose Supabase service-role keys in frontend code.
+- Use appropriate environment variables.
+- Implement secure backend operations where required.
+
+### User account database:
+
+Store only:
+- User ID associated with Supabase Auth.
+- Optional display name.
+- Optional education preferences if explicitly saved.
+- Account creation date.
+- User preference settings.
+
+Do not store:
+- Aadhaar number.
+- OTP.
+- Bank account information.
+- Government scholarship portal passwords.
+- Uploaded personal certificates.
+- Unnecessary personal documents.
+
+---
+
+## 8. OBJECTIVE 6: SAVED SCHOLARSHIPS AND PERSONAL DASHBOARD
+
+Create a user-specific dashboard.
+
+### Features:
+- Saved schemes.
+- Saved scholarships.
+- Scheme details.
+- Application deadlines.
+- Application status tracking.
+
+### Application tracking statuses:
+
+Allow users to manually track:
+- Interested.
+- Planning to Apply.
+- Application Started.
+- Applied.
+- Awaiting Result.
+- Awarded.
+- Not Selected.
+
+These statuses are personal tracking labels only. The application must not claim to verify actual government application status.
+
+### Saved schemes:
+
+Users should be able to:
+- Save a scheme.
+- Remove a saved scheme.
+- View all saved schemes.
+- Update tracking status.
+- View deadline.
+- Open official application link.
+
+The system must store saved schemes securely in Supabase and restrict access to the owning user.
+
+---
+
+## 9. OBJECTIVE 7: SCHEME DATABASE AND ADMIN PANEL
+
+Create a functional admin dashboard to manage scheme data.
+
+### Admin functionality:
+- Add new schemes.
+- Edit schemes.
+- Delete schemes.
+- Update eligibility criteria.
+- Update application deadlines.
+- Update official URLs.
+- Update benefits.
+- Update scheme descriptions.
+- Update scheme status.
+- Update source information.
+- Mark schemes as verified.
+- Set last verified date.
+- Manage scheme categories.
+- View total schemes in the database.
+
+### Scheme database structure:
+
+Create a suitable relational database with the following tables or equivalent normalized structures:
+
+#### Schemes table:
+- scheme_id.
+- scheme_name.
+- scheme_description.
+- scheme_type.
+- government_level.
+- state.
+- department.
+- category.
+- benefit_description.
+- benefit_amount, if verified.
+- application_start_date, if verified.
+- application_deadline, if verified.
+- application_status.
+- official_application_url.
+- official_information_url.
+- source_name.
+- last_verified_date.
+- verification_status.
+- created_at.
+- updated_at.
+
+#### Eligibility criteria table:
+- criteria_id.
+- scheme_id.
+- education_level.
+- course.
+- academic_year.
+- minimum_marks.
+- maximum_income.
+- minimum_income, if applicable.
+- state_requirement.
+- category_requirement.
+- gender_requirement.
+- disability_requirement.
+- other_conditions.
+- mandatory_or_optional.
+
+#### Scheme categories table:
+- category_id.
+- category_name.
+- description.
+
+#### Saved schemes table:
+- saved_id.
+- user_id.
+- scheme_id.
+- saved_at.
+- tracking_status.
+
+#### Optional profile preferences table:
+- profile_id.
+- user_id.
+- education_level.
+- course.
+- state.
+- academic_year.
+- income_range.
+- academic_score_range.
+- optional eligibility preferences.
+- consent_to_save.
+- updated_at.
+
+Use appropriate foreign keys and constraints.
+
+Implement Row Level Security for all user-owned records.
+
+Public scheme information may be accessible to all users, but only authorized administrators may modify scheme data.
+
+Do not expose administrative permissions to ordinary users.
+
+---
+
+## 10. OBJECTIVE 8: SCHEME DATA COLLECTION AND VERIFICATION
+
+Create a scheme dataset containing realistic, verified information.
+
+### Initial dataset:
+
+Populate the database with at least 20 realistic scheme records where reliable official information is available.
+
+Prioritize:
+- Central government scholarships.
+- Karnataka government scholarships.
+- Scholarships for undergraduate students.
+- Scholarships for engineering and technical students.
+- Merit-based scholarships.
+- Income-based scholarships.
+- Welfare-based scholarships.
+- Scholarships for eligible girl students.
+- Scholarships for eligible students with disabilities.
+- Other verified student assistance schemes.
+
+### Data accuracy requirements:
+
+For each scheme, include:
+- Scheme name.
+- Government department.
+- Scheme type.
+- Eligibility criteria.
+- Benefit information.
+- Application link.
+- Official information source.
+- Deadline, only when verified.
+- Last verified date.
+
+### Data sourcing:
+
+Prioritize official sources:
+1. National Scholarship Portal.
+2. Karnataka State Scholarship Portal.
+3. Official government department websites.
+4. myScheme.
+5. Official scheme guideline documents.
+
+Do not invent:
+- Scholarship amounts.
+- Application deadlines.
+- Eligibility criteria.
+- Official application links.
+- Department names.
+- Scheme availability.
+
+If a deadline cannot be verified, display "Deadline not verified" instead of inventing a date.
+
+If eligibility details are incomplete, mark the scheme "Verification Required".
+
+If a scheme is closed, mark it as "Closed" only when reliable information confirms the status.
+
+If the system cannot confirm whether a scheme is currently open, display "Application status not verified".
+
+Do not scrape websites in violation of their terms, policies or access restrictions.
+
+Use a curated initial dataset where automated data retrieval is unavailable.
+
+---
+
+## 11. OBJECTIVE 9: SEARCH, FILTER AND DISCOVERY SYSTEM
+
+Create a comprehensive search system.
+
+### Search:
+- Search by scheme name.
+- Search by department.
+- Search by keyword.
+- Search by state.
+- Search by category.
+- Search by education level.
+
+### Filters:
+- Central Government.
+- State Government.
+- Karnataka.
+- Scholarship.
+- Welfare Scheme.
+- Education.
+- Income-based.
+- Merit-based.
+- Girl students.
+- Disability-related.
+- Application Open.
+- Application Closed.
+- Deadline approaching.
+- Saved schemes.
+
+### Results:
+Display schemes in clean cards.
+
+Each card must show:
+- Scheme name.
+- Department.
+- Scheme type.
+- Benefit information.
+- Eligibility summary.
+- Application status.
+- Deadline if verified.
+- Save button.
+- View details button.
+
+---
+
+## 12. OBJECTIVE 10: APPLICATION GUIDANCE
+
+Provide an application guidance page for each scheme.
+
+The guidance page should explain:
+- Who the scheme is intended for.
+- Eligibility requirements.
+- Documents commonly required according to the official scheme information.
+- How to apply.
+- Where to apply.
+- What the user should verify before applying.
+- Official application portal.
+- Deadline if verified.
+
+Provide an application checklist that users can manually mark as completed.
+
+Example:
+- Check eligibility.
+- Read official scheme guidelines.
+- Prepare required documents.
+- Visit official portal.
+- Submit application.
+- Save application reference privately if desired.
+
+Do not ask users to upload application documents to this platform.
+
+Do not collect application reference numbers unless the user explicitly chooses to store a private optional reminder and the platform has a clear privacy design for it.
+
+Do not automate submissions to government portals.
+
+---
+
+## 13. OBJECTIVE 11: NOTIFICATIONS AND DEADLINE TRACKING
+
+Implement a deadline tracking feature for saved schemes.
+
+### Features:
+- Display upcoming deadlines.
+- Sort saved schemes by deadline.
+- Display deadline reminders on dashboard.
+- Allow users to set reminder preferences.
+- Display notification cards when deadlines are approaching.
+
+Use only verified deadline dates.
+
+Do not generate notifications for fabricated deadlines.
+
+If an application deadline is unknown, do not create a reminder.
+
+Notifications should be optional and user-controlled.
+
+If email notifications are implemented, ensure consent and secure configuration.
+
+---
+
+## 14. OBJECTIVE 12: INFORMATION AND AWARENESS SECTION
+
+Create a useful information section containing:
+
+- How government scholarships work.
+- Difference between Central and State scholarships.
+- How to identify official scholarship portals.
+- How to avoid scholarship fraud.
+- Common scholarship application mistakes.
+- How to prepare scholarship documents.
+- Understanding income eligibility.
+- Understanding merit-based scholarships.
+- Understanding category-specific eligibility.
+- How to check application deadlines.
+- What to do if a scholarship portal is unavailable.
+- How to verify scholarship information.
+
+Provide articles and FAQs with simple language.
+
+Do not present unverified legal, government or eligibility information as authoritative.
+
+---
+
+## 15. NAVIGATION MENU
+
+Include the following navigation items:
+
+- Home.
+- Dashboard.
+- Check Eligibility.
+- Scholarships.
+- Government Schemes.
+- Central Government Schemes.
+- Karnataka Schemes.
+- Scheme Directory.
+- Saved Schemes.
+- Application Guidance.
+- Awareness & FAQs.
+- About Us.
+- Privacy Policy.
+- Login / Register.
+
+Use a responsive navigation bar or sidebar.
+
+For mobile devices, use a collapsible navigation menu.
+
+All navigation links must work.
+
+---
+
+## 16. ABOUT US PAGE
+
+Create an About Us page explaining:
+
+"Scholarship & Government Scheme Eligibility Checker is an educational and informational platform designed to help users discover government scholarships and welfare schemes through a simplified eligibility-based search process.
+
+The platform aims to reduce the effort required to search multiple government portals, provide structured scheme information and guide users toward official application websites.
+
+This platform is not a government website and is not affiliated with any government department unless officially authorized."
+
+Include:
+- Project objectives.
+- Privacy-first approach.
+- Information sources.
+- Limitations.
+- Contact or feedback section if implemented.
+
+---
+
+## 17. FUNCTIONAL REQUIREMENTS
+
+The application must be fully functional.
+
+- All buttons must work.
+- All navigation links must work.
+- All forms must validate inputs.
+- Eligibility matching must use actual implemented logic.
+- Search must work.
+- Filters must work.
+- Scheme cards must display database information.
+- Login must work.
+- Registration must work.
+- Logout must work.
+- Password recovery must work when Supabase is properly configured.
+- Save scheme must work.
+- Remove saved scheme must work.
+- Application tracking must work.
+- User dashboard must retrieve actual user data.
+- Admin operations must be functional and secured.
+- Scheme database must be connected.
+- RLS must be enabled on appropriate tables.
+- The application must handle loading, empty states and errors.
+- Display useful success and failure messages.
+- Do not leave buttons with placeholder actions.
+- Do not display fake statistics.
+- Do not pretend an API, database or authentication service is connected when it is not.
+- Do not silently fail when database operations fail.
+
+---
+
+## 18. TECHNICAL STACK
+
+Use the following stack:
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Modern responsive UI components.
+- Lucide icons.
+
+Backend and database:
+- Supabase.
+- Supabase PostgreSQL.
+- Supabase Authentication.
+- Supabase Row Level Security.
+
+### Architecture:
+- Create reusable components.
+- Separate UI components from data and business logic.
+- Use a structured folder architecture.
+- Implement reusable scheme cards, forms, filters and dashboards.
+- Use typed data models.
+- Use robust validation.
+- Implement error handling.
+- Use secure Supabase integration.
+- Keep administrative functions restricted.
+- Never expose secret keys in frontend code.
+
+### Supabase implementation:
+
+Create and configure:
+- Authentication.
+- Database tables.
+- Foreign key relationships.
+- Row Level Security policies.
+- Admin access control.
+- Scheme data.
+- Saved schemes.
+- Optional user preferences.
+
+Provide SQL migrations or equivalent Supabase setup instructions if needed.
+
+Do not leave database schemas, authentication or data operations as pseudo-code.
+
+---
+
+## 19. SECURITY AND PRIVACY REQUIREMENTS
+
+Security is mandatory.
+
+- Use Supabase Auth.
+- Never store plain-text passwords.
+- Never create a custom password storage table.
+- Never store government portal credentials.
+- Never collect OTPs.
+- Never collect Aadhaar numbers.
+- Never collect bank account numbers.
+- Never request document uploads.
+- Enable RLS.
+- Ensure users can access only their own records.
+- Protect admin functionality.
+- Validate inputs.
+- Avoid unsafe dynamic SQL.
+- Avoid exposing secret keys.
+- Use secure authentication flows.
+- Implement user-controlled data deletion.
+- Do not save profile data without consent.
+- Do not use unnecessary sensitive personal data.
+
+---
+
+## 20. FINAL EXPECTED OUTPUT
+
+Build a complete, working, responsive web application titled:
+
+**Scholarship & Government Scheme Eligibility Checker**
+
+The application must demonstrate the following core objectives:
+
+1. Scholarship Eligibility Checker.
+2. Government Scheme Discovery.
+3. Central Government and State Government scheme classification.
+4. Official Government Portal Directory.
+5. Privacy-First Eligibility Checking.
+6. Secure User Authentication.
+7. Database Management.
+8. Saved Scholarships and Scheme Tracking.
+9. Search and Filtering.
+10. Application Guidance.
+11. Deadline Tracking.
+12. Admin Dashboard for Scheme Management.
+13. Accurate and Verified Scheme Information.
+14. Responsive User Interface.
+15. Secure Database and Access Control.
+
+The website must be functional and database-connected, not just a UI prototype.
+
+Prioritize a working eligibility engine, accurate scheme information, secure user authentication, database functionality, privacy protection and a clean user experience.
+
+Do not omit major features.
+
+Do not substitute working features with placeholder buttons.
+
+Do not use fabricated scholarship information.
+
+Do not claim the platform guarantees scholarship eligibility or approval.
+
+Build the complete application with the required frontend, backend, database, authentication, eligibility logic, navigation and functional modules.
